@@ -2,6 +2,13 @@
   "name": "nasa-project",
   "private": true,
   "scripts": {
+    "server-install": "npm install --prefix server",
+    "client-install": "npm install --prefix client",
+    "install": "npm run server-install && npm run client-install",
+    "server": "npm run watch --prefix server",
+    "client": "npm run start --prefix client",
+    "watch": "npm run server & npm run client",
+    "test": "npm run test --prefix server && npm run test --prefix client",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },

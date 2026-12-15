@@ -4,7 +4,8 @@
   "description": "NASA Mission Control API",
   "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
+    "test-watch": "jest --watch",
     "start": "node src/server.js",
     "watch": "nodemon src/server.js",
     "lint": "eslint ."
@@ -16,7 +17,9 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
-    "nodemon": "^3.1.14"
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.3.2"
   },
   "dependencies": {
     "cors": "^2.8.6",

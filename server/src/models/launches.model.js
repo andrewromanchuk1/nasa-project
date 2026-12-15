@@ -19,6 +19,10 @@ const getAllLaunches = () => {
   return Array.from(launches.values());
 };
 
+const existsLaunchWithId = (launchId) => {
+  return launches.has(launchId);
+};
+
 const addNewLaunch = (launch) => {
   latestFlightNumber++;
   launches.set(
@@ -34,7 +38,18 @@ const addNewLaunch = (launch) => {
   return launches.get(latestFlightNumber);
 };
 
+const abortLaunchById = (launchId) => {
+  const aborted = launches.get(launchId);
+
+  aborted.upcoming = false;
+  aborted.success = false;
+
+  return aborted;
+};
+
 module.exports = {
   getAllLaunches,
+  existsLaunchWithId,
   addNewLaunch,
+  abortLaunchById,
 };

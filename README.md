@@ -2,8 +2,6 @@
 
 A full-stack app for scheduling space missions to potentially habitable exoplanets. You can plan a launch to a planet found by the Kepler telescope, view upcoming launches, abort them, and browse the launch history.
 
-Built while taking the [Complete NodeJS Developer](https://zerotomastery.io/courses/learn-node-js/) course by Zero To Mastery.
-
 ## Tech stack
 
 - **Server:** Node.js, Express 5, csv-parse, morgan, cors
